@@ -1,0 +1,9 @@
+# Tested with Python 3.12.3
+scikit-survival==0.28.0
+scikit-learn==1.9.1
+lifelines==0.30.3
+numpy==2.5.4
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.11.2
+h5py==3.16.0
